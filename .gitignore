@@ -1,0 +1,15 @@
+node_modules/
+dist/
+build/
+.env
+.env.local
+.env.development
+.env.production
+.DS_Store
+*.log
+
+# Mock DB files (keep local testing states local)
+backend/orders_db.json
+backend/audit_logs.json
+backend/analytics_data.json
+backend/customer_twin_state.json

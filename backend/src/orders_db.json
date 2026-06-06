@@ -1,0 +1,156 @@
+{
+  "AMZ-40392": {
+    "platform": "AMAZON",
+    "orderId": "AMZ-40392",
+    "productName": "Sony WH-1000XM5 Wireless Headphones",
+    "price": 29999,
+    "status": "SHIPPED",
+    "currentLocation": "Mumbai Hub",
+    "estimatedDelivery": "2026-06-07T18:14:00.674Z",
+    "carrier": "Amazon Logistics",
+    "trackingHistory": [
+      {
+        "timestamp": "2026-06-03T18:14:00.674Z",
+        "location": "Seller Facility (Bengaluru)",
+        "description": "Order packed and handed over to carrier."
+      },
+      {
+        "timestamp": "2026-06-04T18:14:00.674Z",
+        "location": "Bengaluru Sort Facility",
+        "description": "In transit to destination."
+      },
+      {
+        "timestamp": "2026-06-05T18:14:00.674Z",
+        "location": "Mumbai Hub",
+        "description": "Arrived at transit hub."
+      }
+    ]
+  },
+  "FK-88291": {
+    "platform": "FLIPKART",
+    "orderId": "FK-88291",
+    "productName": "Nothing Phone (2a) 5G",
+    "price": 23999,
+    "status": "DELAYED",
+    "currentLocation": "Delhi Hub",
+    "estimatedDelivery": "2026-06-04T18:14:00.674Z",
+    "carrier": "Delhivery",
+    "trackingHistory": [
+      {
+        "timestamp": "2026-06-01T18:14:00.674Z",
+        "location": "Gurugram Warehouse",
+        "description": "Order dispatched."
+      },
+      {
+        "timestamp": "2026-06-02T18:14:00.674Z",
+        "location": "Delhi Hub",
+        "description": "Stuck due to local weather restrictions."
+      }
+    ]
+  },
+  "ME_9921": {
+    "platform": "MEESHO",
+    "orderId": "ME_9921",
+    "productName": "Handloom Cotton Saree",
+    "price": 850,
+    "status": "OUT_FOR_DELIVERY",
+    "currentLocation": "Kolkata Local Hub",
+    "estimatedDelivery": "2026-06-05T18:14:00.674Z",
+    "carrier": "Shadowfax",
+    "trackingHistory": [
+      {
+        "timestamp": "2026-06-02T18:14:00.674Z",
+        "location": "Surat Dispatch Center",
+        "description": "Shipped."
+      },
+      {
+        "timestamp": "2026-06-04T18:14:00.674Z",
+        "location": "Kolkata Sorting Yard",
+        "description": "Processed."
+      },
+      {
+        "timestamp": "2026-06-05T18:14:00.674Z",
+        "location": "Kolkata Local Hub",
+        "description": "Out for delivery. Courier executive: Ramesh Kumar (+919876543210)."
+      }
+    ]
+  },
+  "MYN-77102": {
+    "platform": "MYNTRA",
+    "orderId": "MYN-77102",
+    "productName": "Nike Air Max Sneakers",
+    "price": 8995,
+    "status": "DELIVERED",
+    "currentLocation": "Pune Hub",
+    "estimatedDelivery": "2026-06-03T18:14:00.674Z",
+    "carrier": "BlueDart",
+    "trackingHistory": [
+      {
+        "timestamp": "2026-06-01T18:14:00.674Z",
+        "location": "Chennai Warehouse",
+        "description": "Dispatched."
+      },
+      {
+        "timestamp": "2026-06-02T18:14:00.674Z",
+        "location": "Pune Sorting Facility",
+        "description": "Arrived."
+      },
+      {
+        "timestamp": "2026-06-03T18:14:00.674Z",
+        "location": "Customer Residence (Pune)",
+        "description": "Delivered. Received by: self."
+      }
+    ]
+  },
+  "UNKNOWN": {
+    "platform": "UNKNOWN",
+    "orderId": "UNKNOWN",
+    "productName": "E-commerce Item",
+    "price": 1500,
+    "status": "SHIPPED",
+    "currentLocation": "Transit Hub",
+    "estimatedDelivery": "2026-06-08T19:08:41.192Z",
+    "carrier": "Standard Logistics",
+    "trackingHistory": [
+      {
+        "timestamp": "2026-06-05T19:08:41.197Z",
+        "location": "Transit Hub",
+        "description": "Dispatched and arrived at transit hub."
+      }
+    ]
+  },
+  "FMPP3383426070": {
+    "platform": "FLIPKART",
+    "orderId": "FMPP3383426070",
+    "productName": "E-commerce Item",
+    "price": 1500,
+    "status": "SHIPPED",
+    "currentLocation": "Transit Hub",
+    "estimatedDelivery": "2026-06-08T19:17:30.992Z",
+    "carrier": "Standard Logistics",
+    "trackingHistory": [
+      {
+        "timestamp": "2026-06-05T19:17:30.994Z",
+        "location": "Transit Hub",
+        "description": "Dispatched and arrived at transit hub."
+      }
+    ]
+  },
+  "SF2496033709FPL": {
+    "platform": "MEESHO",
+    "orderId": "SF2496033709FPL",
+    "productName": "E-commerce Item",
+    "price": 1500,
+    "status": "SHIPPED",
+    "currentLocation": "Transit Hub",
+    "estimatedDelivery": "2026-06-08T19:18:15.182Z",
+    "carrier": "Standard Logistics",
+    "trackingHistory": [
+      {
+        "timestamp": "2026-06-05T19:18:15.182Z",
+        "location": "Transit Hub",
+        "description": "Dispatched and arrived at transit hub."
+      }
+    ]
+  }
+}

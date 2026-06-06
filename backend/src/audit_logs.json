@@ -1,0 +1,221 @@
+[
+  {
+    "conversationId": "session-6huyf9l",
+    "userId": "DEMO_USER_1",
+    "exchanges": [
+      {
+        "timestamp": "2026-06-05T19:23:11.743Z",
+        "sender": "SYSTEM",
+        "text": "[INGESTED NOTIFICATION]: Platform: UNKNOWN | Order ID: UNKNOWN. Logistics status synced: FOUND.",
+        "computedConfidence": 0.55
+      },
+      {
+        "timestamp": "2026-06-05T19:23:15.336Z",
+        "sender": "USER",
+        "text": "When is my package coming? I want updates."
+      },
+      {
+        "timestamp": "2026-06-05T19:23:16.074Z",
+        "sender": "SYSTEM",
+        "text": "I found multiple orders or could not verify the details. Could you clarify the platform (Amazon, Flipkart, Myntra, Meesho) or provide your order ID?",
+        "computedConfidence": 0.55
+      },
+      {
+        "timestamp": "2026-06-05T19:24:00.808Z",
+        "sender": "SYSTEM",
+        "text": "[INGESTED NOTIFICATION]: Platform: FLIPKART | Order ID: FMPP3383426070. Logistics status synced: FOUND.",
+        "computedConfidence": 0.55
+      },
+      {
+        "timestamp": "2026-06-05T19:24:11.785Z",
+        "sender": "USER",
+        "text": "Why is my order FMPP3383426070 delayed?"
+      },
+      {
+        "timestamp": "2026-06-05T19:24:12.715Z",
+        "sender": "SYSTEM",
+        "text": "I found multiple orders or could not verify the details. Could you clarify the platform (Amazon, Flipkart, Myntra, Meesho) or provide your order ID?",
+        "computedConfidence": 0.55
+      },
+      {
+        "timestamp": "2026-06-05T19:24:44.361Z",
+        "sender": "USER",
+        "text": "This is the WORST service! It has been stuck at Delhi for 4 days! I need this package immediately!"
+      },
+      {
+        "timestamp": "2026-06-05T19:24:45.528Z",
+        "sender": "SYSTEM",
+        "text": "I found multiple orders or could not verify the details. Could you clarify the platform (Amazon, Flipkart, Myntra, Meesho) or provide your order ID?",
+        "computedConfidence": 0.55
+      },
+      {
+        "timestamp": "2026-06-05T19:25:18.195Z",
+        "sender": "SYSTEM",
+        "text": "[INGESTED NOTIFICATION]: Platform: MEESHO | Order ID: SF2496033709FPL. Logistics status synced: FOUND.",
+        "computedConfidence": 0.55
+      },
+      {
+        "timestamp": "2026-06-05T19:25:36.129Z",
+        "sender": "USER",
+        "text": "where is my Meesho package?"
+      },
+      {
+        "timestamp": "2026-06-05T19:25:36.999Z",
+        "sender": "SYSTEM",
+        "text": "Your MEESHO order status is active. Latest update: Order ID SF2496033709FPL for \"E-commerce Item\" on MEESHO. Status is SHIPPED. Carrier is Standard Logistics. Latest update at Transit Hub: \"Dispatched and arrived at transit hub.\". Estimated Delivery: Tue Jun 09 2026. The estimated delivery date is listed in the logs.",
+        "computedConfidence": 0.55
+      },
+      {
+        "timestamp": "2026-06-05T19:26:14.779Z",
+        "sender": "USER",
+        "text": "where is my Meesho package?"
+      },
+      {
+        "timestamp": "2026-06-05T19:26:15.745Z",
+        "sender": "SYSTEM",
+        "text": "I found multiple orders or could not verify the details. Could you clarify the platform (Amazon, Flipkart, Myntra, Meesho) or provide your order ID?",
+        "computedConfidence": 0.55
+      },
+      {
+        "timestamp": "2026-06-05T19:26:38.150Z",
+        "sender": "SYSTEM",
+        "text": "[INGESTED NOTIFICATION]: Platform: MYNTRA | Order ID: MYN-77102. Logistics status synced: FOUND.",
+        "computedConfidence": 0.55
+      },
+      {
+        "timestamp": "2026-06-05T19:27:43.068Z",
+        "sender": "USER",
+        "text": "Myntra Update: Your order MYN-77102 is currently in transit near Pune."
+      },
+      {
+        "timestamp": "2026-06-05T19:27:44.175Z",
+        "sender": "SYSTEM",
+        "text": "Your MYNTRA order status is active. Latest update: Order ID MYN-77102 for \"Nike Air Max Sneakers\" on MYNTRA. Status is DELIVERED. Carrier is BlueDart. Latest update at Customer Residence (Pune): \"Delivered. Received by: self.\". Estimated Delivery: Wed Jun 03 2026. The estimated delivery date is listed in the logs.",
+        "computedConfidence": 0.55
+      },
+      {
+        "timestamp": "2026-06-05T19:28:02.397Z",
+        "sender": "USER",
+        "text": "I changed my mind. Cancel my order MYN-77102 and give me a full refund right now."
+      },
+      {
+        "timestamp": "2026-06-05T19:28:03.259Z",
+        "sender": "SYSTEM",
+        "text": "I found multiple orders or could not verify the details. Could you clarify the platform (Amazon, Flipkart, Myntra, Meesho) or provide your order ID?",
+        "computedConfidence": 0.55
+      }
+    ],
+    "resolvedPlatformMetadata": {
+      "inferredPlatform": "MYNTRA",
+      "extractedOrderId": "MYN-77102",
+      "currentTransitHub": "Unknown Hub",
+      "estimatedDelivery": "2026-06-07T19:28:03.259Z"
+    },
+    "finalSystemStatus": "CLARIFIED",
+    "createdAt": "2026-06-05T19:28:03.261Z"
+  },
+  {
+    "conversationId": "session-lu8zj82",
+    "userId": "DEMO_USER_1",
+    "exchanges": [
+      {
+        "timestamp": "2026-06-06T04:48:57.980Z",
+        "sender": "SYSTEM",
+        "text": "[INGESTED NOTIFICATION]: Platform: FLIPKART | Order ID: FMPP3383426070. Logistics status synced: FOUND.",
+        "computedConfidence": 0.55
+      },
+      {
+        "timestamp": "2026-06-06T04:48:59.382Z",
+        "sender": "USER",
+        "text": "I received delivery failure but I am at home! Cancel and refund my money right now!"
+      },
+      {
+        "timestamp": "2026-06-06T04:49:00.144Z",
+        "sender": "SYSTEM",
+        "text": "I found multiple orders associated with your profile. Could you clarify the platform or provide the order ID?",
+        "computedConfidence": 0.55
+      }
+    ],
+    "resolvedPlatformMetadata": {
+      "inferredPlatform": "FLIPKART",
+      "extractedOrderId": "FMPP3383426070",
+      "currentTransitHub": "undefined Hub",
+      "estimatedDelivery": "2026-06-08T04:49:00.144Z"
+    },
+    "finalSystemStatus": "CLARIFIED",
+    "createdAt": "2026-06-06T04:49:00.145Z"
+  },
+  {
+    "conversationId": "session-x1rid5z",
+    "userId": "GOLD_USER_1",
+    "exchanges": [
+      {
+        "timestamp": "2026-06-06T05:37:38.414Z",
+        "sender": "SYSTEM",
+        "text": "[INGESTED NOTIFICATION]: Platform: FLIPKART | Order ID: FK-88291. Logistics status synced: FOUND.",
+        "computedConfidence": 0.88
+      },
+      {
+        "timestamp": "2026-06-06T05:37:39.808Z",
+        "sender": "USER",
+        "text": "My phone FK-88291 is late. Why?"
+      },
+      {
+        "timestamp": "2026-06-06T05:37:40.495Z",
+        "sender": "SYSTEM",
+        "text": "I see that your order is currently delayed at the transit hub. According to our latest logs: \"Order ID FK-88291 for \"Nothing Phone (2a) 5G\" on FLIPKART. Status is DELAYED. Carrier is Delhivery. Latest update at Delhi Hub: \"Stuck due to local weather restrictions.\". Estimated Delivery: Thu Jun 04 2026\". We are working with the carrier to resolve this as quickly as possible.",
+        "computedConfidence": 0.88
+      },
+      {
+        "timestamp": "2026-06-06T05:37:41.294Z",
+        "sender": "USER",
+        "text": "My phone FK-88291 is late. Why?"
+      },
+      {
+        "timestamp": "2026-06-06T05:37:42.001Z",
+        "sender": "SYSTEM",
+        "text": "I see that your order is currently delayed at the transit hub. According to our latest logs: \"Order ID FK-88291 for \"Nothing Phone (2a) 5G\" on FLIPKART. Status is DELAYED. Carrier is Delhivery. Latest update at Delhi Hub: \"Stuck due to local weather restrictions.\". Estimated Delivery: Thu Jun 04 2026\". We are working with the carrier to resolve this as quickly as possible.",
+        "computedConfidence": 0.88
+      }
+    ],
+    "resolvedPlatformMetadata": {
+      "inferredPlatform": "FLIPKART",
+      "extractedOrderId": "FK-88291",
+      "currentTransitHub": "undefined Hub",
+      "estimatedDelivery": "2026-06-08T05:37:42.001Z"
+    },
+    "finalSystemStatus": "STABLE",
+    "createdAt": "2026-06-06T05:37:42.002Z"
+  },
+  {
+    "conversationId": "session-ffbr4kv",
+    "userId": "VIP_USER_1",
+    "exchanges": [
+      {
+        "timestamp": "2026-06-06T06:57:20.850Z",
+        "sender": "SYSTEM",
+        "text": "[INGESTED NOTIFICATION]: Platform: AMAZON | Order ID: AMZ-40392. Logistics status synced: FOUND.",
+        "computedConfidence": 0.92
+      },
+      {
+        "timestamp": "2026-06-06T06:57:22.836Z",
+        "sender": "USER",
+        "text": "Where is my package? Is it shipped?"
+      },
+      {
+        "timestamp": "2026-06-06T06:57:23.557Z",
+        "sender": "SYSTEM",
+        "text": "Your AMAZON order status is active. Latest update: Order ID AMZ-40392 for \"Sony WH-1000XM5 Wireless Headphones\" on AMAZON. Status is SHIPPED. Carrier is Amazon Logistics. Latest update at Mumbai Hub: \"Arrived at transit hub.\". Estimated Delivery: Sun Jun 07 2026. The estimated delivery date is listed in the logs.",
+        "computedConfidence": 0.92
+      }
+    ],
+    "resolvedPlatformMetadata": {
+      "inferredPlatform": "AMAZON",
+      "extractedOrderId": "AMZ-40392",
+      "currentTransitHub": "undefined Hub",
+      "estimatedDelivery": "2026-06-08T06:57:23.558Z"
+    },
+    "finalSystemStatus": "STABLE",
+    "createdAt": "2026-06-06T06:57:23.566Z"
+  }
+]

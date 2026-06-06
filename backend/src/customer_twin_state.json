@@ -1,0 +1,23 @@
+{
+  "DEMO_USER_1": {
+    "userId": "DEMO_USER_1",
+    "trustScore": 86,
+    "mood": "HAPPY",
+    "escalationRisk": 0.2,
+    "issueType": "REFUND_DELAY"
+  },
+  "VIP_USER_1": {
+    "userId": "VIP_USER_1",
+    "trustScore": 89,
+    "mood": "HAPPY",
+    "escalationRisk": 0.2,
+    "issueType": "DELIVERY_DELAY"
+  },
+  "GOLD_USER_1": {
+    "userId": "GOLD_USER_1",
+    "trustScore": 54,
+    "mood": "FRUSTRATED",
+    "escalationRisk": 0.5,
+    "issueType": "DELIVERY_DELAY"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "supportCostSaved": 125000,
+  "preventedEscalations": 428,
+  "averageTrustScore": 80.2,
+  "recoverySuccessRate": 72,
+  "churnRisk": 12,
+  "trustHeatmap": {
+    "AMAZON": 86,
+    "FLIPKART": 77,
+    "MYNTRA": 79,
+    "MEESHO": 76
+  }
+}
